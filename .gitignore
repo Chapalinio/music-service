@@ -1,0 +1,45 @@
+## Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Tt]est[Rr]esults/
+[Bb]uild-[Ll]og.*
+publish/
+
+## Visual Studio / Rider / VS Code
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.code-workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+
+## NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+## Local secrets & dev configs
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+secrets.json
+
+## OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Docker (опційно, якщо не трекаєш локальні override)
+docker-compose.override.yml
